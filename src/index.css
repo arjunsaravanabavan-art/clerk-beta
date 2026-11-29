@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dc-ink: #0a0a0a;
+    --dc-ink-2: #141414;
+    --dc-ink-3: #1c1c1c;
+    --dc-paper: #f4f1ea;
+    --dc-paper-2: #ece8de;
+    --dc-paper-3: #e3decf;
+    --dc-line: rgba(10, 10, 10, 0.14);
+    --dc-line-soft: rgba(10, 10, 10, 0.08);
+    --dc-muted: rgba(10, 10, 10, 0.62);
+    --dc-orange: #fc5d15;
+    --dc-orange-hover: #e9510f;
+    --dc-orange-deep: #b8430d;
+
+    --font-display: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--dc-paper);
+    color: var(--dc-ink);
+    letter-spacing: -0.005em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--dc-ink);
+    color: var(--dc-paper);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Authentic dreamclerk.com Editorial Blog Prose (Paper #f4f1ea + Ink #0a0a0a + Orange #fc5d15 + Geist / Instrument Serif / JetBrains Mono) */
+.editorial-prose {
+  font-family: var(--font-sans);
+  color: #141414;
+  font-size: 1.03125rem;
+  line-height: 1.75;
+}
+
+.editorial-prose h2 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--dc-ink);
+  letter-spacing: -0.028em;
+  margin-top: 2.35rem;
+  margin-bottom: 0.9rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--dc-line-soft);
+  scroll-margin-top: 5.5rem;
+}
+
+.editorial-prose h3 {
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  color: var(--dc-ink);
+  letter-spacing: -0.02em;
+  margin-top: 1.75rem;
+  margin-bottom: 0.625rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.editorial-prose p {
+  margin-bottom: 1.25rem;
+  text-wrap: pretty;
+}
+
+.editorial-prose ul,
+.editorial-prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.editorial-prose ul {
+  list-style-type: disc;
+}
+
+.editorial-prose ol {
+  list-style-type: decimal;
+}
+
+.editorial-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.editorial-prose li::marker {
+  color: var(--dc-orange);
+}
+
+.editorial-prose strong {
+  color: var(--dc-ink);
+  font-weight: 600;
+}
+
+.editorial-prose a {
+  color: var(--dc-orange-deep);
+  text-decoration: underline;
+  text-decoration-color: rgba(252, 93, 21, 0.55);
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.editorial-prose a:hover {
+  color: var(--dc-orange);
+  text-decoration-color: var(--dc-orange);
+}
+
+.editorial-prose blockquote {
+  margin: 1.6rem 0;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--dc-paper-2);
+  border: 1px solid var(--dc-line);
+  border-radius: 0.5rem;
+  color: var(--dc-ink);
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  line-height: 1.35;
+  font-style: italic;
+}
+
+.editorial-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.6rem 0;
+  font-size: 0.9rem;
+  background-color: #ffffff;
+  border: 1px solid var(--dc-line);
+}
+
+.editorial-prose th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--dc-ink);
+  background-color: var(--dc-paper-2);
+  border-bottom: 1px solid var(--dc-line);
+  padding: 0.7rem 0.9rem;
+}
+
+.editorial-prose td {
+  border-bottom: 1px solid var(--dc-line-soft);
+  padding: 0.7rem 0.9rem;
+  color: #1c1c1c;
+}
+
+.editorial-prose pre {
+  background-color: var(--dc-ink);
+  color: var(--dc-paper);
+  padding: 1.05rem 1.25rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  font-size: 0.85rem;
+  border: 1px solid rgba(244, 241, 234, 0.14);
+}
+
+.editorial-prose code:not(pre code) {
+  background-color: var(--dc-paper-2);
+  color: var(--dc-ink);
+  padding: 0.12rem 0.38rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+  border: 1px solid var(--dc-line-soft);
+}

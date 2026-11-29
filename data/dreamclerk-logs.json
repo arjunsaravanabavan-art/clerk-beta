@@ -1,0 +1,72 @@
+[
+  {
+    "id": "evt_1795838283254_cvixx",
+    "at": "2026-11-28T03:58:03.254Z",
+    "action": "auto-index",
+    "category": "sitemap",
+    "actor": "Dashboard",
+    "summary": "Updated landing page modal timing (5s / 3s) · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · Connect GSC once to auto-stamp GSC Submitted date",
+    "ok": true,
+    "detail": "https://www.dreamclerk.com/, https://www.dreamclerk.com/sitemap.xml, https://www.dreamclerk.com/blog"
+  },
+  {
+    "id": "evt_1795838277745_2kzah",
+    "at": "2026-11-28T03:57:57.745Z",
+    "action": "github:popup-timing",
+    "category": "automation",
+    "actor": "Dashboard",
+    "summary": "Updated landing page modal timing (5s on page open, 3s after close) in src/components/GlobalNotifyGate.tsx",
+    "ok": true,
+    "detail": "https://github.com/arjunsaravanabavan-art/dreamclerk-landing-page/commit/7f929e4f0d8cbc5342051a5149de059bc863fe81"
+  },
+  {
+    "id": "evt_1795835309494_9rn3c",
+    "at": "2026-11-28T03:08:29.494Z",
+    "action": "auto-index",
+    "category": "sitemap",
+    "actor": "Dashboard",
+    "summary": "Updated landing page modal timing (5s / 3s) · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · Connect GSC once to auto-stamp GSC Submitted date",
+    "ok": true,
+    "detail": "https://www.dreamclerk.com/, https://www.dreamclerk.com/sitemap.xml, https://www.dreamclerk.com/blog"
+  },
+  {
+    "id": "evt_1795835304180_y5e9h",
+    "at": "2026-11-28T03:08:24.180Z",
+    "action": "github:popup-timing",
+    "category": "automation",
+    "actor": "Dashboard",
+    "summary": "Updated landing page modal timing (5s on page open, 3s after close) in src/components/GlobalNotifyGate.tsx",
+    "ok": true,
+    "detail": "https://github.com/arjunsaravanabavan-art/dreamclerk-landing-page/commit/1c58e29f20791785e0f2f1b3fa02c39a8d7881a9"
+  },
+  {
+    "id": "evt_1795834741195_tfwux",
+    "at": "2026-11-28T02:59:01.195Z",
+    "action": "gsc-sitemap",
+    "category": "sitemap",
+    "actor": "Dashboard",
+    "summary": "Submitted https://www.dreamclerk.com/sitemap.xml (657 URLs) directly to sc-domain:dreamclerk.com in Google Search Console",
+    "ok": true,
+    "detail": "Submitted date: 2026-11-28T02:58:58.255Z"
+  },
+  {
+    "id": "evt_1795834601775_qebm9",
+    "at": "2026-11-28T02:56:41.775Z",
+    "action": "auto-index",
+    "category": "blog",
+    "actor": "Dashboard",
+    "summary": "Published blog post \"TISS Recruitment 2026 Research Interns: How to Build Verifiable Proof\" · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · Connect GSC once to auto-stamp GSC Submitted date",
+    "ok": true,
+    "detail": "https://www.dreamclerk.com/blog/tiss-recruitment-2026-research-interns-how-to-build-verifiable-proof, https://www.dreamclerk.com/blog, https://www.dreamclerk.com/sitemap.xml"
+  },
+  {
+    "id": "evt_1795834088326_ng3qz",
+    "at": "2026-11-28T02:48:08.326Z",
+    "action": "autopilot:boot",
+    "category": "automation",
+    "actor": "24/7 Autopilot",
+    "summary": "Clerk 24/7 Background Autopilot initialized and monitoring dreamclerk.com",
+    "ok": true,
+    "detail": "5 autonomous pipeline(s) active"
+  }
+]

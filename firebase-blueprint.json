@@ -1,0 +1,136 @@
+{
+  "entities": {
+    "SiteProfile": {
+      "title": "SiteProfile",
+      "description": "Website domain, brand identity, audience, and conversion CTA configuration owned by a user.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "domain": { "type": "string", "minLength": 3, "maxLength": 255 },
+        "brandName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "niche": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "targetAudience": { "type": "string", "maxLength": 300 },
+        "tone": { "type": "string", "maxLength": 80 },
+        "ctaHeadline": { "type": "string", "maxLength": 160 },
+        "ctaUrl": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "domain", "brandName", "niche", "targetAudience", "tone", "ctaHeadline", "ctaUrl", "createdAt", "updatedAt"]
+    },
+    "BlogPost": {
+      "title": "BlogPost",
+      "description": "Crowd-pulling SEO blog article with SERP metadata, structured FAQs, JSON-LD, cover prompt, and multi-channel traffic distribution kit.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "siteId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "slug": { "type": "string", "minLength": 1, "maxLength": 180, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "category": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["draft", "scheduled", "published"] },
+        "scheduledDate": { "type": "string", "maxLength": 32 },
+        "primaryKeyword": { "type": "string", "maxLength": 120 },
+        "secondaryKeywords": { "type": "array", "description": "Up to 15 secondary SEO keywords" },
+        "metaTitle": { "type": "string", "maxLength": 120 },
+        "metaDescription": { "type": "string", "maxLength": 320 },
+        "excerpt": { "type": "string", "maxLength": 500 },
+        "keyTakeaways": { "type": "array", "description": "Up to 10 key takeaway bullets" },
+        "contentMarkdown": { "type": "string", "maxLength": 80000 },
+        "faqs": { "type": "array", "description": "Up to 15 FAQ items for FAQPage rich snippets" },
+        "internalLinks": { "type": "array", "description": "Up to 20 internal linking suggestions" },
+        "schemaJsonLd": { "type": "string", "maxLength": 25000 },
+        "coverImagePrompt": { "type": "string", "maxLength": 800 },
+        "coverImageUrl": { "type": "string", "maxLength": 1200 },
+        "crowdKit": { "type": "object", "description": "Multi-channel social, video, email, and community distribution copy" },
+        "headlineVariants": { "type": "array", "description": "Up to 8 CTR headline variations" },
+        "googleDocUrl": { "type": "string", "maxLength": 400 },
+        "seoScore": { "type": "number" },
+        "wordCount": { "type": "number" },
+        "readTimeMinutes": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "siteId", "title", "slug", "category", "status", "scheduledDate", "primaryKeyword", "secondaryKeywords", "metaTitle", "metaDescription", "excerpt", "keyTakeaways", "contentMarkdown", "faqs", "internalLinks", "schemaJsonLd", "coverImagePrompt", "coverImageUrl", "crowdKit", "headlineVariants", "googleDocUrl", "seoScore", "wordCount", "readTimeMinutes", "createdAt", "updatedAt"]
+    },
+    "TrafficCluster": {
+      "title": "TrafficCluster",
+      "description": "Live Google Search grounded keyword cluster and viral content gap opportunity.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "siteId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "pillarTopic": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "trendingAngle": { "type": "string", "maxLength": 300 },
+        "searchIntent": { "type": "string", "enum": ["Informational", "Commercial", "Transactional", "Navigational"] },
+        "crowdPotential": { "type": "string", "enum": ["High", "Breakout", "Steady"] },
+        "keywords": { "type": "array", "description": "Up to 20 long-tail keyword opportunities" },
+        "peopleAlsoAsk": { "type": "array", "description": "Up to 15 People Also Ask queries" },
+        "competitorGaps": { "type": "array", "description": "Up to 15 competitor gaps" },
+        "groundingSources": { "type": "array", "description": "Up to 20 Google Search web citations" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "siteId", "pillarTopic", "trendingAngle", "searchIntent", "crowdPotential", "keywords", "peopleAlsoAsk", "competitorGaps", "groundingSources", "createdAt", "updatedAt"]
+    },
+    "SeoAudit": {
+      "title": "SeoAudit",
+      "description": "Live URL technical, on-page, CTR, and indexing SEO audit report.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "siteId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "targetUrl": { "type": "string", "minLength": 4, "maxLength": 500 },
+        "summary": { "type": "string", "maxLength": 2000 },
+        "scores": { "type": "object", "description": "Overall, technical, onPage, content, and indexing scores 0-100" },
+        "issues": { "type": "array", "description": "Up to 40 prioritized SEO audit findings" },
+        "recommendedHeadHtml": { "type": "string", "maxLength": 12000 },
+        "recommendedSchemaJsonLd": { "type": "string", "maxLength": 15000 },
+        "groundingSources": { "type": "array", "description": "Up to 20 Google Search web citations" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "siteId", "targetUrl", "summary", "scores", "issues", "recommendedHeadHtml", "recommendedSchemaJsonLd", "groundingSources", "createdAt", "updatedAt"]
+    },
+    "IndexingRecord": {
+      "title": "IndexingRecord",
+      "description": "URL crawl readiness and Google Search Console / IndexNow submission tracking entry.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "siteId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "url": { "type": "string", "minLength": 4, "maxLength": 500 },
+        "title": { "type": "string", "maxLength": 200 },
+        "canonicalUrl": { "type": "string", "maxLength": 500 },
+        "schemaTypes": { "type": "array", "description": "Up to 10 attached schema types" },
+        "status": { "type": "string", "enum": ["Draft", "Ready to Submit", "Submitted", "Indexed"] },
+        "notes": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "siteId", "url", "title", "canonicalUrl", "schemaTypes", "status", "notes", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/sites/{siteId}": {
+      "schema": { "$ref": "#/entities/SiteProfile" },
+      "description": "User-owned website profile configurations."
+    },
+    "/posts/{postId}": {
+      "schema": { "$ref": "#/entities/BlogPost" },
+      "description": "SEO-optimized blog posts and crowd distribution kits."
+    },
+    "/clusters/{clusterId}": {
+      "schema": { "$ref": "#/entities/TrafficCluster" },
+      "description": "Google Search grounded keyword clusters and viral topic opportunities."
+    },
+    "/audits/{auditId}": {
+      "schema": { "$ref": "#/entities/SeoAudit" },
+      "description": "Live website SEO audits and generated technical fixes."
+    },
+    "/indexingItems/{itemId}": {
+      "schema": { "$ref": "#/entities/IndexingRecord" },
+      "description": "URL crawl and indexing status tracker entries."
+    }
+  }
+}

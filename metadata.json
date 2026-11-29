@@ -1,0 +1,6 @@
+{
+  "name": "RankPress",
+  "description": "AI-powered website SEO optimization, indexing acceleration, and crowd-pulling autonomous blog publishing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

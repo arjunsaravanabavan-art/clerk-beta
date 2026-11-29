@@ -1,0 +1,137 @@
+{
+  "masterEnabled": true,
+  "faqFocusTopic": "online internships india fresher proof of work certificates",
+  "lastCronTickAt": "2026-11-28T17:34:17.579Z",
+  "lastCronSummary": "Awake & healthy — checked all 7 pipelines (none overdue yet).",
+  "cronTickCount": 1,
+  "pipelines": {
+    "clerkAutopilotPatrol": {
+      "id": "clerkAutopilotPatrol",
+      "label": "Clerk 24/7 Autonomous Sitemap, 404 Blocker & Indexing Patrol",
+      "description": "Runs automatically in the background even when you are away: checks live sitemap.xml, prunes any dead 404 (Page Missing) links from GitHub, submits sitemap to Google Search Console + IndexNow + WebSub, and logs a plain-English report.",
+      "enabled": true,
+      "intervalHours": 3,
+      "lastRunAt": "2026-11-29T11:09:13.431Z",
+      "nextRunAt": "2026-11-29T14:09:13.431Z",
+      "lastStatus": "success",
+      "lastSummary": "Patrolled 677 live sitemap URLs (127 blogs), 0 broken links found. IndexNow 200 (Working / Accepted) · Sitemap submitted to Google Search Console."
+    },
+    "dailyAutoBlog": {
+      "id": "dailyAutoBlog",
+      "label": "Auto 100/100 SEO Blog Publisher (3 Blogs Daily · Every 5h)",
+      "description": "Publishes up to 3 fresh, non-duplicate Indian internship & fresher career SEO blogs daily at 5-hour intervals with 5+ Dreamclerk internal links, pushes live to Supabase, and pings IndexNow.",
+      "enabled": true,
+      "intervalHours": 5,
+      "dailyLimit": 3,
+      "dailyCount": 3,
+      "dailyDateIst": "2026-11-29",
+      "lastRunAt": "2026-11-29T11:09:27.139Z",
+      "nextRunAt": "2026-11-30T03:30:00.000Z",
+      "lastStatus": "success",
+      "lastSummary": "Daily cap reached — Supabase rate guard active so container restarts cannot publish extra blogs today (next slot tomorrow 9:00 AM IST)."
+    },
+    "faqRedditEngine": {
+      "id": "faqRedditEngine",
+      "label": "Auto 10-Question FAQ & Internal Links Publisher (/faq + Hub)",
+      "description": "Mines Reddit (r/developersIndia, r/Btechtards, r/Indian_Academia) & Google trending queries, writes 10 high-intent FAQs packed with Dreamclerk internal links, uploads them live to /faq on GitHub, and publishes a 10-Q&A hub post.",
+      "enabled": true,
+      "intervalHours": 24,
+      "dailyLimit": 1,
+      "dailyCount": 0,
+      "dailyDateIst": "2026-11-29",
+      "lastRunAt": null,
+      "nextRunAt": "2026-11-29T17:18:36.420Z",
+      "lastStatus": "idle",
+      "lastSummary": "Active 24/7 — uploads 10 FAQ questions with internal links daily to /faq & blog hub."
+    },
+    "internalLinkBooster": {
+      "id": "internalLinkBooster",
+      "label": "Auto Internal Link Booster",
+      "description": "Scans published Supabase blog posts with <4 internal links and injects contextual links to /internship-tracks, /how, /verify, /faq, city tracks, and related blog posts.",
+      "enabled": true,
+      "intervalHours": 12,
+      "lastRunAt": "2026-11-29T11:09:11.164Z",
+      "nextRunAt": "2026-11-29T23:09:11.164Z",
+      "lastStatus": "success",
+      "lastSummary": "Injected 6 internal links across 2 live blog posts (0 still under-linked). Auto-boosted internal links across 2 live blog post(s) · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · GSC sitemap submitted to sc-domain:dreamclerk.com"
+    },
+    "dailyLinkedInPost": {
+      "id": "dailyLinkedInPost",
+      "label": "Auto LinkedIn Daily Publisher (1 Post/Day + High-Res Poster)",
+      "description": "Publishes 1 high-traffic LinkedIn post daily with a 1800×1350 HD Dreamclerk Orange/White/Black brand poster (transparent Orbital Logo, rotating across 8 distinct designs) and tracked dreamclerk.com blog link.",
+      "enabled": true,
+      "intervalHours": 24,
+      "dailyLimit": 1,
+      "dailyCount": 0,
+      "dailyDateIst": "2026-11-29",
+      "lastRunAt": null,
+      "nextRunAt": "2026-11-29T17:18:36.420Z",
+      "lastStatus": "idle",
+      "lastSummary": "Active 24/7 — 1 LinkedIn post/day with 1800×1350 HD brand poster."
+    },
+    "jobNewsDigest": {
+      "id": "jobNewsDigest",
+      "label": "Auto India Job News & Dreamclerk Job Plan Publisher",
+      "description": "Fetches live Indian fresher/off-campus/internship hiring news with clickable source reference links, pairs every story with a Dreamclerk Job Plan, publishes to Supabase, and pings IndexNow.",
+      "enabled": true,
+      "intervalHours": 24,
+      "lastRunAt": null,
+      "nextRunAt": "2026-11-29T17:18:36.420Z",
+      "lastStatus": "idle",
+      "lastSummary": "Active 24/7 — publishes India hiring & job plan digest daily."
+    },
+    "sitemapAndUnpublishedSync": {
+      "id": "sitemapAndUnpublishedSync",
+      "label": "Auto Sitemap, Unpublished Sync & IndexNow Ping",
+      "description": "Publishes any unpublished Supabase drafts, verifies full sitemap coverage & IndexNow key file, and pings IndexNow.",
+      "enabled": true,
+      "intervalHours": 6,
+      "lastRunAt": "2026-11-29T11:09:10.838Z",
+      "nextRunAt": "2026-11-29T17:09:10.838Z",
+      "lastStatus": "success",
+      "lastSummary": "Published 0 draft(s), verified 677 URLs in live sitemap.xml, and synced indexing (IndexNow 200 — Working / Accepted · GSC Sitemap Submitted)."
+    }
+  },
+  "logs": [
+    {
+      "id": "run_1795950567139_yxxo",
+      "pipelineId": "dailyAutoBlog",
+      "pipelineLabel": "Auto 100/100 SEO Blog Publisher (3 Blogs Daily · Every 5h)",
+      "triggeredBy": "schedule",
+      "status": "success",
+      "summary": "Auto-published \"Full-Stack React & Node.js Internship Proof-of-Work Checklist\" live at https://www.dreamclerk.com/blog/full-stack-react-node-js-internship-proof-of-work-checklist · AgriciDaniel/claude-seo Final Layer: 72→98/100 (4 word upgrades). Auto-published blog \"Full-Stack React & Node.js Internship Proof-of-Work Checklist\" · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · GSC sitemap submitted to sc-domain:dreamclerk.com · LinkedIn: LinkedIn not connected — auto-post skipped. (1/3 today — next in 5h)",
+      "startedAt": "2026-11-29T11:09:03.752Z",
+      "finishedAt": "2026-11-29T11:09:27.139Z"
+    },
+    {
+      "id": "run_1795950553431_yy0b",
+      "pipelineId": "clerkAutopilotPatrol",
+      "pipelineLabel": "Clerk 24/7 Autonomous Sitemap, 404 Blocker & Indexing Patrol",
+      "triggeredBy": "schedule",
+      "status": "success",
+      "summary": "Patrolled 677 live sitemap URLs (127 blogs), 0 broken links found. IndexNow 200 (Working / Accepted) · Sitemap submitted to Google Search Console.",
+      "startedAt": "2026-11-29T11:09:03.745Z",
+      "finishedAt": "2026-11-29T11:09:13.431Z"
+    },
+    {
+      "id": "run_1795950551164_n9x3",
+      "pipelineId": "internalLinkBooster",
+      "pipelineLabel": "Auto Internal Link Booster",
+      "triggeredBy": "schedule",
+      "status": "success",
+      "summary": "Injected 6 internal links across 2 live blog posts (0 still under-linked). Auto-boosted internal links across 2 live blog post(s) · Verified in live sitemap.xml · IndexNow accepted (200 (Working / Accepted)) · Google WebSub pinged · GSC sitemap submitted to sc-domain:dreamclerk.com",
+      "startedAt": "2026-11-29T11:09:03.793Z",
+      "finishedAt": "2026-11-29T11:09:11.164Z"
+    },
+    {
+      "id": "run_1795950550838_5vie",
+      "pipelineId": "sitemapAndUnpublishedSync",
+      "pipelineLabel": "Auto Sitemap, Unpublished Sync & IndexNow Ping",
+      "triggeredBy": "schedule",
+      "status": "success",
+      "summary": "Published 0 draft(s), verified 677 URLs in live sitemap.xml, and synced indexing (IndexNow 200 — Working / Accepted · GSC Sitemap Submitted).",
+      "startedAt": "2026-11-29T11:09:03.795Z",
+      "finishedAt": "2026-11-29T11:09:10.838Z"
+    }
+  ]
+}
